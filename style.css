@@ -88,13 +88,13 @@ main {
   min-height: 100vh;
 }
 
-.image-sidebar--container {
+.image-sidebar-container {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   align-items: center;
   position: relative;
-  flex: 1;
+  width: 40%;
 
   > img {
     position: absolute;
@@ -108,7 +108,7 @@ main {
   :last-child,
   :last-child > a {
     z-index: 1;
-    color: #F5F5F5;
+    color: #f5f5f5;
   }
 }
 
@@ -130,5 +130,26 @@ main {
     color: #ffffff;
     font-family: 'Norse Bold';
     font-size: 72px;
+  }
+}
+
+.content-container {
+  display: flex;
+  flex-direction: column;
+  padding: 48px;
+  background-color: #f5f5f5;
+  width: 100%;
+}
+
+.content-text-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  > p {
+    font-weight: 600;
+    font-size: 24px;
+    max-width: 55ch;
+    line-height: 1.2;
   }
 }
