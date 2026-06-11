@@ -83,6 +83,10 @@ h6 {
   src: url('./assets/fonts/norse/Norsebold.otf');
 }
 
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
 main {
   display: flex;
   min-height: 100vh;
