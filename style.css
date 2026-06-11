@@ -167,3 +167,16 @@ form {
     font-weight: 500;
   }
 }
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+
+  label {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 12px;
+    font-weight: 600;
+    color: hsla(0, 0%, 0%, 0.373);
+  }
+}
