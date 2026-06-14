@@ -186,4 +186,8 @@ form {
     font-weight: 600;
     color: hsla(0, 0%, 0%, 0.373);
   }
+
+  input:focus {
+    box-shadow: 0 4px 10px 1px hsla(0, 0%, 0%, 0.174);
+  }
 }
