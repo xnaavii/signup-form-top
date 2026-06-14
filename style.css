@@ -219,7 +219,7 @@ main {
     box-shadow: 0 4px 10px 1px hsla(0, 0%, 0%, 0.174);
   }
 
-  input:invalid {
+  input:user-invalid {
     border: 2px inset red;
   }
 }
